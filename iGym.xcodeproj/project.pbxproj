@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		918685CE29FBADD2002109BF /* iGymApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685CD29FBADD2002109BF /* iGymApp.swift */; };
+		918685D029FBADD2002109BF /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685CF29FBADD2002109BF /* Persistence.swift */; };
+		918685D329FBADD2002109BF /* iGym.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 918685D129FBADD2002109BF /* iGym.xcdatamodeld */; };
+		918685D529FBADD2002109BF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685D429FBADD2002109BF /* ContentView.swift */; };
+		918685D729FBADD4002109BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 918685D629FBADD4002109BF /* Assets.xcassets */; };
+		918685DB29FBADD4002109BF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 918685DA29FBADD4002109BF /* Preview Assets.xcassets */; };
+		918685E529FBADD4002109BF /* iGymTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685E429FBADD4002109BF /* iGymTests.swift */; };
+		918685EF29FBADD4002109BF /* iGymUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685EE29FBADD4002109BF /* iGymUITests.swift */; };
+		918685F129FBADD4002109BF /* iGymUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918685F029FBADD4002109BF /* iGymUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		918685E129FBADD4002109BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 918685C229FBADD2002109BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 918685C929FBADD2002109BF;
+			remoteInfo = iGym;
+		};
+		918685EB29FBADD4002109BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 918685C229FBADD2002109BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 918685C929FBADD2002109BF;
+			remoteInfo = iGym;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		918685CA29FBADD2002109BF /* iGym.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iGym.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		918685CD29FBADD2002109BF /* iGymApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iGymApp.swift; sourceTree = "<group>"; };
+		918685CF29FBADD2002109BF /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		918685D229FBADD2002109BF /* iGym.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = iGym.xcdatamodel; sourceTree = "<group>"; };
+		918685D429FBADD2002109BF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		918685D629FBADD4002109BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		918685D829FBADD4002109BF /* iGym.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iGym.entitlements; sourceTree = "<group>"; };
+		918685DA29FBADD4002109BF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		918685E029FBADD4002109BF /* iGymTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iGymTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		918685E429FBADD4002109BF /* iGymTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iGymTests.swift; sourceTree = "<group>"; };
+		918685EA29FBADD4002109BF /* iGymUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iGymUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		918685EE29FBADD4002109BF /* iGymUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iGymUITests.swift; sourceTree = "<group>"; };
+		918685F029FBADD4002109BF /* iGymUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iGymUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		918685C729FBADD2002109BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685DD29FBADD4002109BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685E729FBADD4002109BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		918685C129FBADD2002109BF = {
+			isa = PBXGroup;
+			children = (
+				918685CC29FBADD2002109BF /* iGym */,
+				918685E329FBADD4002109BF /* iGymTests */,
+				918685ED29FBADD4002109BF /* iGymUITests */,
+				918685CB29FBADD2002109BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		918685CB29FBADD2002109BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				918685CA29FBADD2002109BF /* iGym.app */,
+				918685E029FBADD4002109BF /* iGymTests.xctest */,
+				918685EA29FBADD4002109BF /* iGymUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		918685CC29FBADD2002109BF /* iGym */ = {
+			isa = PBXGroup;
+			children = (
+				918685CD29FBADD2002109BF /* iGymApp.swift */,
+				918685CF29FBADD2002109BF /* Persistence.swift */,
+				918685D429FBADD2002109BF /* ContentView.swift */,
+				918685D629FBADD4002109BF /* Assets.xcassets */,
+				918685D829FBADD4002109BF /* iGym.entitlements */,
+				918685D129FBADD2002109BF /* iGym.xcdatamodeld */,
+				918685D929FBADD4002109BF /* Preview Content */,
+			);
+			path = iGym;
+			sourceTree = "<group>";
+		};
+		918685D929FBADD4002109BF /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				918685DA29FBADD4002109BF /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		918685E329FBADD4002109BF /* iGymTests */ = {
+			isa = PBXGroup;
+			children = (
+				918685E429FBADD4002109BF /* iGymTests.swift */,
+			);
+			path = iGymTests;
+			sourceTree = "<group>";
+		};
+		918685ED29FBADD4002109BF /* iGymUITests */ = {
+			isa = PBXGroup;
+			children = (
+				918685EE29FBADD4002109BF /* iGymUITests.swift */,
+				918685F029FBADD4002109BF /* iGymUITestsLaunchTests.swift */,
+			);
+			path = iGymUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		918685C929FBADD2002109BF /* iGym */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 918685F429FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGym" */;
+			buildPhases = (
+				918685C629FBADD2002109BF /* Sources */,
+				918685C729FBADD2002109BF /* Frameworks */,
+				918685C829FBADD2002109BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iGym;
+			productName = iGym;
+			productReference = 918685CA29FBADD2002109BF /* iGym.app */;
+			productType = "com.apple.product-type.application";
+		};
+		918685DF29FBADD4002109BF /* iGymTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 918685F729FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGymTests" */;
+			buildPhases = (
+				918685DC29FBADD4002109BF /* Sources */,
+				918685DD29FBADD4002109BF /* Frameworks */,
+				918685DE29FBADD4002109BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				918685E229FBADD4002109BF /* PBXTargetDependency */,
+			);
+			name = iGymTests;
+			productName = iGymTests;
+			productReference = 918685E029FBADD4002109BF /* iGymTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		918685E929FBADD4002109BF /* iGymUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 918685FA29FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGymUITests" */;
+			buildPhases = (
+				918685E629FBADD4002109BF /* Sources */,
+				918685E729FBADD4002109BF /* Frameworks */,
+				918685E829FBADD4002109BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				918685EC29FBADD4002109BF /* PBXTargetDependency */,
+			);
+			name = iGymUITests;
+			productName = iGymUITests;
+			productReference = 918685EA29FBADD4002109BF /* iGymUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		918685C229FBADD2002109BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					918685C929FBADD2002109BF = {
+						CreatedOnToolsVersion = 14.3;
+					};
+					918685DF29FBADD4002109BF = {
+						CreatedOnToolsVersion = 14.3;
+						TestTargetID = 918685C929FBADD2002109BF;
+					};
+					918685E929FBADD4002109BF = {
+						CreatedOnToolsVersion = 14.3;
+						TestTargetID = 918685C929FBADD2002109BF;
+					};
+				};
+			};
+			buildConfigurationList = 918685C529FBADD2002109BF /* Build configuration list for PBXProject "iGym" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 918685C129FBADD2002109BF;
+			productRefGroup = 918685CB29FBADD2002109BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				918685C929FBADD2002109BF /* iGym */,
+				918685DF29FBADD4002109BF /* iGymTests */,
+				918685E929FBADD4002109BF /* iGymUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		918685C829FBADD2002109BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				918685DB29FBADD4002109BF /* Preview Assets.xcassets in Resources */,
+				918685D729FBADD4002109BF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685DE29FBADD4002109BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685E829FBADD4002109BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		918685C629FBADD2002109BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				918685CE29FBADD2002109BF /* iGymApp.swift in Sources */,
+				918685D329FBADD2002109BF /* iGym.xcdatamodeld in Sources */,
+				918685D529FBADD2002109BF /* ContentView.swift in Sources */,
+				918685D029FBADD2002109BF /* Persistence.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685DC29FBADD4002109BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				918685E529FBADD4002109BF /* iGymTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		918685E629FBADD4002109BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				918685F129FBADD4002109BF /* iGymUITestsLaunchTests.swift in Sources */,
+				918685EF29FBADD4002109BF /* iGymUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		918685E229FBADD4002109BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 918685C929FBADD2002109BF /* iGym */;
+			targetProxy = 918685E129FBADD4002109BF /* PBXContainerItemProxy */;
+		};
+		918685EC29FBADD4002109BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 918685C929FBADD2002109BF /* iGym */;
+			targetProxy = 918685EB29FBADD4002109BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		918685F229FBADD4002109BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		918685F329FBADD4002109BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		918685F529FBADD4002109BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iGym/iGym.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"iGym/Preview Content\"";
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGym;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		918685F629FBADD4002109BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iGym/iGym.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"iGym/Preview Content\"";
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGym;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		918685F829FBADD4002109BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGymTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iGym.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iGym";
+			};
+			name = Debug;
+		};
+		918685F929FBADD4002109BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGymTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iGym.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iGym";
+			};
+			name = Release;
+		};
+		918685FB29FBADD4002109BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGymUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iGym;
+			};
+			name = Debug;
+		};
+		918685FC29FBADD4002109BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9Z4JDD8LS5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.unisa.studenti.tirocinio.iGymUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iGym;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		918685C529FBADD2002109BF /* Build configuration list for PBXProject "iGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				918685F229FBADD4002109BF /* Debug */,
+				918685F329FBADD4002109BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		918685F429FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				918685F529FBADD4002109BF /* Debug */,
+				918685F629FBADD4002109BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		918685F729FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGymTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				918685F829FBADD4002109BF /* Debug */,
+				918685F929FBADD4002109BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		918685FA29FBADD4002109BF /* Build configuration list for PBXNativeTarget "iGymUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				918685FB29FBADD4002109BF /* Debug */,
+				918685FC29FBADD4002109BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		918685D129FBADD2002109BF /* iGym.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				918685D229FBADD2002109BF /* iGym.xcdatamodel */,
+			);
+			currentVersion = 918685D229FBADD2002109BF /* iGym.xcdatamodel */;
+			path = iGym.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 918685C229FBADD2002109BF /* Project object */;
+}
