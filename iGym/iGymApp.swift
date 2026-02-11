@@ -1,20 +1,23 @@
-//
-//  iGymApp.swift
-//  iGym
-//
-//  Created by ALESSIO COSENZA on 28/04/23.
-//
+
 
 import SwiftUI
 
 @main
 struct iGymApp: App {
+    
     let persistenceController = PersistenceController.shared
+    
+    @AppStorage ("isDarkMode") private var isDarkMode = false
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView(){
+                
+                ContentView()
+                .preferredColorScheme(isDarkMode ? .dark : .light)
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
+                
+            }
         }
     }
 }

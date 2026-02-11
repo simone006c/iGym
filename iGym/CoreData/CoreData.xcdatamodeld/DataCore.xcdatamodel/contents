@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21754" systemVersion="22E261" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="EsercizioEntity" representedClassName="EsercizioEntity" syncable="YES">
+        <attribute name="codice" optional="YES" attributeType="String"/>
+        <attribute name="nome" optional="YES" attributeType="String"/>
+        <attribute name="peso" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="ripetizioni" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="serie" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <relationship name="scheda" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="SchedaEntity" inverseName="esercizi" inverseEntity="SchedaEntity"/>
+        <uniquenessConstraints>
+            <uniquenessConstraint>
+                <constraint value="codice"/>
+            </uniquenessConstraint>
+        </uniquenessConstraints>
+    </entity>
+    <entity name="SchedaEntity" representedClassName="SchedaEntity" syncable="YES">
+        <attribute name="codice" optional="YES" attributeType="String"/>
+        <attribute name="nome" optional="YES" attributeType="String"/>
+        <relationship name="esercizi" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="EsercizioEntity" inverseName="scheda" inverseEntity="EsercizioEntity"/>
+        <uniquenessConstraints>
+            <uniquenessConstraint>
+                <constraint value="codice"/>
+            </uniquenessConstraint>
+        </uniquenessConstraints>
+    </entity>
+</model>
